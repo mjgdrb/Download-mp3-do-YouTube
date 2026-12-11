@@ -67,4 +67,4 @@ python Terminal.py
 
 2. Cole a URL do vídeo quando solicitado e pressione Enter.
 
-3. Aguarde a mensagem Download finalizado! no console.
+3. Aguarde a mensagem "Download finalizado!" no console.
