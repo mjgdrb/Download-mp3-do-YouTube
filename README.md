@@ -35,7 +35,7 @@ pip install yt-dlp customtkinter
 
 ## 🚀 Como Usar
 
-### Opção 1: Interface Gráfica
+### 🔵 Opção 1: Interface Gráfica
 
 Ideal para quem prefere uma interface visual (em modo escuro) e deseja escolher onde salvar cada download.
 
@@ -53,7 +53,7 @@ python Interface.py
 
 4. Aguarde a confirmação "Download finalizado" aparecer na tela.
 
-### Opção 2: Linha de Comando
+### 🔵 Opção 2: Linha de Comando
 
 Rápida e direta pelo terminal. Os arquivos são salvos automaticamente em uma pasta chamada pasta_musicas (criada no mesmo diretório do script).
 
