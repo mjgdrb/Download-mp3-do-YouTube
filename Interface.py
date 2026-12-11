@@ -5,29 +5,37 @@ import os
 
 
 def mp3down():
+
+    resultado_download.configure(text='Iniciando Download', text_color='yellow')
     
     url = campo_url.get()
 
     pasta = filedialog.askdirectory()
 
-    ydl_opcoes = {
-        'js_runtimes': {'node': {}},
-        'format' : 'bestaudio/best',
-        'postprocessors' : 
-        [
-            {
-            'key':'FFmpegExtractAudio',
-            'preferredcodec':'mp3',
-            'preferredquality': '192',
-            }
-        ],
-        'outtmpl': os.path.join(pasta, '%(title)s.%(ext)s')
+    if url != "":
+
+        ydl_opcoes = {
+            'js_runtimes': {'node': {}},
+            'format' : 'bestaudio/best',
+            'postprocessors' : 
+            [
+                {
+                'key':'FFmpegExtractAudio',
+                'preferredcodec':'mp3',
+                'preferredquality': '192',
                 }
+            ],
+            'outtmpl': os.path.join(pasta, '%(title)s.%(ext)s')
+                    }
 
-    with yt_dlp.YoutubeDL(ydl_opcoes) as ydl:
-        ydl.download([url])
+        with yt_dlp.YoutubeDL(ydl_opcoes) as ydl:
+            ydl.download([url])
 
-    resultado_download.configure(text='Download finalizado', text_color='green')
+        resultado_download.configure(text='Download finalizado', text_color='green')
+
+    else:
+
+        resultado_download.configure(text='URL Não Identificada', text_color='red')
 
 
 # Aparência 
