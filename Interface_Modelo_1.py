@@ -1,10 +1,14 @@
 import yt_dlp
 import customtkinter as ctk
+from tkinter import filedialog
+import os
 
 
 def mp3down():
     
     url = campo_url.get()
+
+    pasta = filedialog.askdirectory()
 
     ydl_opcoes = {
         'js_runtimes': {'node': {}},
@@ -17,7 +21,7 @@ def mp3down():
             'preferredquality': '192',
             }
         ],
-        'outtmpl':'pasta_musicas/%(title)s.%(ext)s'
+        'outtmpl': os.path.join(pasta, '%(title)s.%(ext)s')
                 }
 
     with yt_dlp.YoutubeDL(ydl_opcoes) as ydl:
@@ -33,13 +37,13 @@ ctk.set_appearance_mode('dark') # coloca no modo dark
 
 app = ctk.CTk()         # Cria a janela
 app.title("MP3 DOWN")   # Título da janela
-app.geometry('300x300') # Tamanho da janela
+app.geometry('300x350') # Tamanho da janela
 
 # Criação dos campos
 
 # Label mp3down
 label_mp3down = ctk.CTkLabel(app,text='MP3 DOWN')
-label_mp3down.pack(pady=20)
+label_mp3down.pack(pady=10)
 
 # Label url
 label_url = ctk.CTkLabel(app, text='URL:')
@@ -49,9 +53,9 @@ label_url.pack(pady=10)
 campo_url = ctk.CTkEntry(app,placeholder_text="Insira a URL")
 campo_url.pack(pady=10)
 
-# Botão
-botao_enviar = ctk.CTkButton(app,text='Baixar', command=mp3down)
-botao_enviar.pack(pady=10)
+# Botão baixar
+botao_baixar = ctk.CTkButton(app,text='Baixar', command=mp3down)
+botao_baixar.pack(pady=10)
 
 # Campo feedback
 resultado_download = ctk.CTkLabel(app, text='')
