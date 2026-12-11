@@ -20,10 +20,10 @@ Uma ferramenta em Python para download e conversão de áudios do YouTube para f
 
 Para que o projeto funcione corretamente, você precisará ter os seguintes utilitários instalados no seu sistema operacional:
 
-* **Python 3.14**
-* **[FFmpeg](https://ffmpeg.org/)** (necessário para a conversão de áudio para `.mp3`)
-* **[Node.js](https://nodejs.org/)** (necessário para a execução de rotinas JS do YouTube pelo `yt-dlp`)
-
+* **[Python](https://www.python.org/)** — Linguagem principal
+* **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** — Download e extração das mídias
+* **[FFmpeg](https://ffmpeg.org/)** — Processamento e conversão dos arquivos de áudio
+* **[CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)** — Interface gráfica moderna
 ---
 
 ## 📦 Dependências do Python
@@ -31,43 +31,6 @@ Para que o projeto funcione corretamente, você precisará ter os seguintes util
 Instale as bibliotecas necessárias executando o comando abaixo no seu terminal:
 
 ```bash
-pip install yt-dlp customtkinter
+pip install yt-dlp customtkinter ffmpeg
 
 ```
-
----
-
-## 🚀 Como Usar
-
-O projeto possui duas formas de execução:
-
-### 1. Linha de Comando (`main.py`)
-
-Execução simples via terminal.
-
-```bash
-python main.py
-
-```
-
-> **Nota:** O script criará automaticamente uma pasta chamada `pasta_musicas` no mesmo diretório para salvar seus arquivos MP3.
-
-### 2. Interface Gráfica (`interface01.py`)
-
-Execução com interface visual intuitiva desenvolvida em CustomTkinter.
-
-```bash
-python interface01.py
-
-```
-
-> **Nota:** Os arquivos baixados através da interface gráfica também serão salvos automaticamente na pasta `pasta_musicas`.
-
----
-
-## 🧰 Tecnologias Utilizadas
-
-* **[Python](https://www.python.org/)** — Linguagem principal
-* **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** — Download e extração das mídias
-* **[FFmpeg](https://ffmpeg.org/)** — Processamento e conversão dos arquivos de áudio
-* **[CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)** — Interface gráfica moderna
