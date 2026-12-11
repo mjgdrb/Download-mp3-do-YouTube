@@ -31,6 +31,6 @@ Para que o projeto funcione corretamente, você precisará ter os seguintes util
 Instale as bibliotecas necessárias executando o comando abaixo no seu terminal:
 
 ```bash
-pip install yt-dlp customtkinter ffmpeg
+pip install yt-dlp customtkinter 
 
 ```
