@@ -37,12 +37,12 @@ ctk.set_appearance_mode('dark') # coloca no modo dark
 
 app = ctk.CTk()         # Cria a janela
 app.title("MP3 DOWN")   # Título da janela
-app.geometry('300x350') # Tamanho da janela
+app.geometry('400x250') # Tamanho da janela
 
 # Criação dos campos
 
 # Label mp3down
-label_mp3down = ctk.CTkLabel(app,text='MP3 DOWN')
+label_mp3down = ctk.CTkLabel(app,text='MP3 DOWNLOAD')
 label_mp3down.pack(pady=10)
 
 # Label url
@@ -50,11 +50,11 @@ label_url = ctk.CTkLabel(app, text='URL:')
 label_url.pack(pady=10)
 
 # Campo url
-campo_url = ctk.CTkEntry(app,placeholder_text="Insira a URL")
+campo_url = ctk.CTkEntry(app,placeholder_text="Insira a URL", width=350)
 campo_url.pack(pady=10)
 
 # Botão baixar
-botao_baixar = ctk.CTkButton(app,text='Baixar', command=mp3down)
+botao_baixar = ctk.CTkButton(app,text='Baixar', command=mp3down, width=100)
 botao_baixar.pack(pady=10)
 
 # Campo feedback
