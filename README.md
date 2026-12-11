@@ -1,5 +1,3 @@
-
-
 ---
 
 # 🎵 MP3DOWN
@@ -30,7 +28,39 @@ Para que o projeto funcione corretamente, você precisará ter os seguintes util
 
 Instale as bibliotecas necessárias executando o comando abaixo no seu terminal:
 
-```bash
+```
 pip install yt-dlp customtkinter 
 
 ```
+
+## 🚀 Como Usar
+
+### Opção 1: Interface Gráfica
+
+1. Execute o arquivo da interface:
+
+```
+
+python Interface.py
+
+```
+
+2. Cole o link do vídeo do YouTube no campo "Insira a URL".
+
+3. Clique em Baixar e selecione a pasta de destino na janela que será aberta.
+
+4. Aguarde a confirmação "Download finalizado" aparecer na tela.
+
+### Opção 2: Linha de 
+
+1. Execute o arquivo pelo terminal:
+
+```
+
+python Terminal.py
+
+```
+
+2. Cole a URL do vídeo quando solicitado e pressione Enter.
+
+3. Aguarde a mensagem Download finalizado! no console.
